@@ -156,7 +156,7 @@ on its site or in its postings (`employer_published`):
 - `website` is a site that describes the same business as the company's postings,
   never one matched on the name alone. It is the main address the company goes by,
   not the regional, app or help-desk host a visitor is sent on to, and it carries
-  `www.` only where the site answers nowhere else.
+  a `www` prefix only where the site answers nowhere else.
 - `hq_city` is a city the company calls its headquarters or base, or its one postal
   address. A registered office or a page's structured data counts only where the
   company also has jobs, or says it is, in that city. Several offices and no named
