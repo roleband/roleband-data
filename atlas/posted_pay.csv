@@ -6425,12 +6425,8 @@ okta,"Staff Software Engineer, MacOS",SW Eng - Core Identity-670,,,2026,194000,2
 okta,"Vice President, Associate General Counsel, Commercial Legal",Legal-170,,,2026,322000,443000,1,2026-10-14
 openai,3P Silicon Architect,Scaling,Datacenter Design,,2026,342000,555000,1,2026-10-10
 openai,Applied AI Architect,Go To Market,Technical Success,,2025,156600,276000,1,2026-10-10
-openai,Applied AI Architect,Go To Market,Technical Success,,2026,156600,276000,1,2026-10-10
-openai,"Applied AI Architect, Digital Natives",Go To Market,Technical Success,,2026,221000,278000,1,2026-10-10
 openai,"Applied AI Architect, Digital Natives (Strategics)",Go To Market,Technical Success,,2026,218000,278000,1,2026-10-10
 openai,"Applied AI Architect, Enterprise",Go To Market,Technical Success,,2026,221000,276000,1,2026-10-10
-openai,"Applied AI Architect, Government",OpenAI for Gov,OpenAI for Gov,,2026,234000,335000,1,2026-10-10
-openai,"Applied AI Architect, Healthcare & Life Sciences",Go To Market,Technical Success,,2026,221000,278000,1,2026-10-10
 openai,"Applied AI Architect, Retail",Go To Market,Technical Success,,2026,217000,276000,1,2026-10-10
 openai,"Asset Compliance Program Lead, Hardware",Finance,Finance,,2026,216000,240000,1,2026-10-10
 openai,"Backend Software Engineer, Gov",Applied AI,B2B Applications,,2025,207000,385000,1,2026-10-10
@@ -6475,7 +6471,6 @@ openai,Head of Treasury Markets,Finance,Finance,,2026,266000,295000,1,2026-10-10
 openai,IC Agentic Engineering Manager - Stargate,Scaling,Scaling,,2026,293000,385000,1,2026-10-10
 openai,"Lead Safety Engineer, Robotics",Research,Robotics,,2026,342000,468000,1,2026-10-10
 openai,Legal Program Manager (Regulatory Compliance),Legal,Legal,,2026,162000,180000,1,2026-10-10
-openai,"Manager, Applied AI Architect",Go To Market,Technical Success,,2026,280000,300000,1,2026-10-10
 openai,"Manager, Applied AI Engineering (Codex)",Go To Market,Technical Success,,2026,302000,335000,1,2026-10-10
 openai,"Manager, Applied AI Engineering (Digital Natives)",Go To Market,Technical Success,,2026,251000,335000,1,2026-10-10
 openai,"Manager, Applied AI Engineering (Digital Natives)",Go To Market,Technical Success,,2026,302000,335000,1,2026-10-10
@@ -7777,6 +7772,7 @@ zscaler,Staff Technical Program Manager - Compliance Architecture,Exposure Manag
 9-mothers,Senior Optomechanical Engineer,Hardware Engineering,Hardware Engineering,,2026,160000,190000,1,2026-12-19
 9-mothers,Sr. Electrical Harness Engineer,Hardware Engineering,Hardware Engineering,,2026,140000,175000,1,2026-12-19
 9-mothers,Sr. Mechatronics Engineer - Actuation & Drivetrain,Hardware Engineering,Hardware Engineering,,2026,150000,200000,1,2026-12-19
+9fin,Account Executive,Sales,Sales,,2026,90000,150000,1,2026-12-19
 9fin,"Strategy & Operations, Office of the CEO",Operations,Operations,,2026,135000,175000,1,2026-12-19
 a-place-for-mom,Senior Director of Engineering - Web Platform,Technology,Technology,,2026,240000,245000,1,2026-12-19
 ab-inbev-growth-group,Global Communications Insights Manager,Marketing,,,2026,165000,185000,1,2026-12-19
@@ -8364,6 +8360,7 @@ alpacahealth,Full Stack Software Engineer,Engineering,Engineering,,2026,120000,2
 alpacahealth,Graphic Designer,Marketing,Marketing,,2026,60000,90000,1,2026-12-19
 alpacahealth,Marketing Engineer,Marketing,Marketing,,2026,130000,180000,1,2026-12-19
 alpacahealth,Product Manager,Product,Product,,2026,100000,200000,1,2026-12-19
+alpacahealth,Referral Partnerships Manager,Outside Sales / Field,Outside Sales / Field,,2026,70000,100000,10,2026-12-19
 alpacahealth,Senior Backend Software Engineer,Engineering,Engineering,,2026,200000,250000,1,2026-12-19
 alpacahealth,Senior Full-Stack Software Engineer,Engineering,Engineering,,2026,200000,250000,1,2026-12-19
 alpacahealth,Senior Product Designer,Product,Product,,2026,160000,200000,1,2026-12-19
@@ -8911,7 +8908,9 @@ arena,Software Engineer - ML Infrastructure,Engineering,Engineering,,2025,150000
 arena,Software Engineer - Product Security,Security,Security,,2025,150000,350000,1,2026-12-19
 arena,Technical Recruiter,People,People,,2025,150000,260000,1,2026-12-19
 arevon,Senior Counsel,Legal,,,2026,220000,250000,1,2026-12-19
+arketa,Account Executive - SMB,Sales,Sales,,2026,50000,60000,1,2026-12-19
 arketa,Performance Marketing Manager,Marketing,Marketing,,2026,110000,160000,1,2026-12-19
+arketa,Sales Development Representative,Sales,Sales,,2026,45000,50000,1,2026-12-19
 armada,"Vice President, Data Center Operations",Hardware Design Engineering,,,2026,239920,299900,1,2026-12-19
 armada,"Vice President, Supply Chain",Data Center Supply Chain,,,2026,239920,299900,1,2026-12-19
 ars-pharmaceuticals-operations-inc,Area Sales Manager - Plains,Field Sales,,,2026,200000,220000,1,2026-12-19
@@ -8974,6 +8973,9 @@ assorthealth,"Product Manager, AI Agents",Product & Design,Product & Design,,202
 assorthealth,Product Operations Manager,Product & Design,Product & Design,,2026,180000,225000,1,2026-12-19
 assorthealth,"Program Manager Lead, Health Systems",Deployment & Operations,Deployment & Operations,,2026,160000,200000,1,2026-12-19
 assorthealth,Research Engineer,Engineering,Engineering,,2026,210000,295000,1,2026-12-19
+assorthealth,"Senior Agent Strategy Manager, Enterprise",Deployment & Operations,Agent Strategy,,2026,155000,190000,1,2026-12-19
+assorthealth,"Senior Agent Strategy Manager, Health Systems",Deployment & Operations,Agent Strategy,,2026,155000,190000,1,2026-12-19
+assorthealth,"Senior Agent Strategy Manager, Strategic",Deployment & Operations,Agent Strategy,,2026,155000,190000,1,2026-12-19
 assorthealth,"Senior People Partner (HRBP), GTM",People & Talent,People Operations,,2026,180000,240000,1,2026-12-19
 assorthealth,"Senior People Partner (HRBP), Tech",People & Talent,People & Talent,,2026,180000,240000,1,2026-12-19
 assorthealth,"Senior Product Manager, AI Agents",Product & Design,Product & Design,,2026,190000,230000,1,2026-12-19
@@ -9117,6 +9119,7 @@ atg,Member of Technical Staff (Research Engineering),Engineering,Engineering,,20
 atg,Member of Technical Staff (iOS),Engineering,Engineering,,2025,160000,240000,1,2026-12-19
 atg,Research Scientist,Engineering,Engineering,,2025,200000,300000,1,2026-12-19
 athena-hq,Product Engineer,Product and Engineering,Product and Engineering,,2025,140000,200000,1,2026-12-19
+atira,Founding Account Executive US,GTM,GTM,,2026,120000,160000,1,2026-12-19
 atob,"Senior Software Engineer, Full Stack",Engineering,Engineering,,2026,150000,190000,1,2026-12-19
 atomic,Senior Perception Engineer,Sauron,Sauron,,2026,220000,260000,1,2026-12-19
 atomic,VP of Engineering,Pre-Launch Companies,Pre-Launch Companies,,2026,200000,280000,1,2026-12-19
@@ -9578,6 +9581,7 @@ blitzy,Solution Architect,Customer Delivery,Customer Delivery,,2026,104000,15600
 blitzy,Solution Architect,Customer Delivery,Customer Delivery,,2026,120000,135000,1,2026-12-19
 blitzy,Staff Security Engineer,Engineering,Engineering,,2026,270000,290000,1,2026-12-19
 blockstream,"Accounting Manager, Global GL Operations",Finance & Operations,Finance & Operations,,2026,130000,150000,1,2026-12-19
+blockworks,Business Development Representative,Sales,Sales,,2026,60000,70000,1,2026-12-19
 bloomreach,Finance Manager (GTM),G&A - FLS,,,2021,140000,175000,1,2026-12-19
 blossom-health,Applied AI Engineer,Engineering,Engineering,,2026,150000,220000,1,2026-12-19
 blossom-health,Member of Technical Staff,Engineering,Engineering,,2026,150000,220000,1,2026-12-19
@@ -10020,6 +10024,7 @@ civilgrid,Senior/Staff Security Engineer,Engineering,Engineering,,2026,137318,22
 civilgrid,Software Engineer,Engineering,Engineering,,2026,132039,201101,1,2026-12-19
 claim-health,Full Stack Engineer,Engineering,Engineering,,2025,150000,200000,1,2026-12-19
 clair,Brand & Marketing Designer,Design,Design,,2026,140000,150000,1,2026-12-19
+clair,Partnerships Lead,Operations,Operations,,2026,160000,175000,1,2026-12-19
 clair,Senior Data Analyst,Data,Data,,2026,160000,165000,1,2026-12-19
 clair,"Senior Fullstack Engineer, Core Products",Technology,Technology,,2026,160000,190000,1,2026-12-19
 clair,UX Researcher,Design,Design,,2026,150000,160000,1,2026-12-19
@@ -10043,6 +10048,8 @@ clearway-energy,"Manager/Senior Manager, EPC Procurement",Procurement,,,2026,110
 clearway-energy,"Senior Manager, Procurement",Procurement,,,2026,154000,180000,4,2026-12-19
 clera,Chief of Staff / Operations,Engineering,Engineering,,2026,100000,120000,1,2026-12-19
 clera,Chief of Staff to the CEO,Engineering,Engineering,,2026,150000,225000,1,2026-12-19
+clera,Director of Partnerships,Engineering,Engineering,,2026,175000,250000,1,2026-12-19
+clera,Head of Customer Success,Engineering,Engineering,,2026,150000,176000,1,2026-12-19
 clera,Head of Engineering,Engineering,Engineering,,2026,180000,220000,1,2026-12-19
 clera,Head of Talent Acquisition,Engineering,Engineering,,2026,170000,180000,1,2026-12-19
 clickhouse,AI Operations Engineer - NAMER,Operations,Business Technology,,2026,106000,143000,1,2026-12-19
@@ -10198,6 +10205,7 @@ commerceiq,Financial Analyst,Finance,,,2026,90000,105000,1,2026-12-19
 commercetools,Principal Talent Acquisition Partner (GTM),People,,,2026,150000,170000,1,2026-12-19
 commercetools,Senior Director Demand Generation,Marketing,,,2026,190000,230000,1,2026-12-19
 commercetools,Senior Talent Acquisition Partner (GTM),People,,,2026,120000,150000,1,2026-12-19
+commure,"Head of National Accounts, Enterprise Sales",Enterprise,Sales,,2026,250000,250000,1,2026-12-19
 commure,"Manager, Strategic Partnerships",Corporate,Corporate,,2026,170000,185000,1,2026-12-19
 commure,"Operations Manager, Air",Mid Market - Athelas,Operations,,2026,80000,120000,1,2026-12-19
 commure,"Senior Engineering Manager, Ambient Product",Engineering,Engineering,,2026,240000,275000,1,2026-12-19
@@ -10463,6 +10471,7 @@ ctgt,Senior Software Engineer,Engineering,Engineering,,2026,175000,250000,1,2026
 cubesoftware,Account Executive,Sales,Sales,,2025,80000,100000,1,2026-12-19
 cubesoftware,Community & Events Marketing Manager,Marketing,Marketing,,2026,85000,105000,1,2026-12-19
 cubesoftware,Sales Development Representative,Sales,Sales,,2026,55000,55000,1,2026-12-19
+cuesta-partners,AI Solutions Architect | US,Technology & AI Consulting,Data & AI Consulting,,2026,145000,188000,1,2026-12-19
 culture-amp,Lead Legal Operations Specialist,Legal,,,2026,145400,176000,1,2026-12-19
 curaleaf,Accountant II,Accounting|318,,,2026,68000,80000,1,2026-12-19
 curaleaf,Cost Accountant II,Accounting|318,,,2026,70000,78000,1,2026-12-19
@@ -10502,6 +10511,17 @@ current-advisors,Tax Manager,Abacus!,Abacus!,,2026,116000,130000,3,2026-12-19
 current-advisors,Tax Manager,BFJ,BFJ,,2026,110000,140000,1,2026-12-19
 current-advisors,Tax Manager/Partner Track,Bowers Accountants & Advisors,Bowers Accountants & Advisors,,2026,80000,120000,1,2026-12-19
 curri,Brand Designer,Technology,Design,,2026,76000,86000,1,2026-12-19
+curri,"Outside Sales Representative (Atlanta, GA)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Baltimore , MD)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Birmingham, AL)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Central, CA)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Dallas, TX)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Houston, TX)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,Outside Sales Representative (Midwest),Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (New York, NY)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Omaha, NE)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Portland, OR)",Growth,Growth,,2026,80000,80000,1,2026-12-19
+curri,"Outside Sales Representative (Seattle, WA)",Growth,Growth,,2026,80000,80000,1,2026-12-19
 curri,"Paralegal, Corporate & Compliance",Legal,Legal,,2026,96000,110000,1,2026-12-19
 curri,"Senior Product Manager, Marketplace Supply",Technology,Product,,2026,175000,200000,1,2026-12-19
 curri,Senior Security Engineer,Technology,Engineering,,2026,178000,215000,1,2026-12-19
@@ -10856,24 +10876,40 @@ drata,GTM Engineer,Operations,Operations,,2026,150000,175000,1,2026-12-19
 dualentry,Account Executive,Sales,Sales,,2026,120000,150000,1,2026-12-19
 dualentry,"Account Executive (San Francisco, Hybrid)",Sales,Sales,,2026,120000,150000,1,2026-12-19
 dualentry,Analytics & Data Engineering (Lead or Head),Business Operations,Business Operations,,2026,135000,190000,1,2026-12-19
+dualentry,Business Development Representative,Sales,Sales,,2026,75000,95000,1,2026-12-19
 dualentry,Chief of Staff (Office of the CEO),Business Operations,Business Operations,,2026,120000,175000,1,2026-12-19
 dualentry,Controller,Finance,Finance,,2026,160000,200000,1,2026-12-19
+dualentry,Customer Success Lead/Manager,Customer Experience,Customer Experience,,2026,140000,190000,1,2026-12-19
+dualentry,Director of Customer Success,Customer Experience,Customer Experience,,2026,180000,260000,1,2026-12-19
 dualentry,Founding Growth Product Manager,Product,Product,,2026,220000,280000,1,2026-12-19
 dualentry,GTM Engineer,Marketing,Marketing,,2026,135000,200000,1,2026-12-19
 dualentry,Growth Marketing Lead,Marketing,Marketing,,2026,160000,210000,1,2026-12-19
+dualentry,Head of Business Development,Sales,Sales,,2026,180000,220000,1,2026-12-19
 dualentry,Head of Product Design,Product,Product,,2026,180000,275000,1,2026-12-19
+dualentry,Head of Strategic Partnerships,Sales,Sales,,2026,175000,300000,1,2026-12-19
+dualentry,Implementation Manager/Director,Customer Experience,Customer Experience,,2026,200000,280000,1,2026-12-19
+dualentry,Partner Development Manager,Sales,Sales,,2026,120000,160000,1,2026-12-19
+dualentry,Partner Development Representative,Sales,Sales,,2026,120000,160000,1,2026-12-19
+dualentry,Partnerships Marketing Lead,Marketing,Marketing,,2026,160000,210000,1,2026-12-19
 dualentry,People Operations Generalist (NYC),Human Resources,Human Resources,,2026,140000,180000,1,2026-12-19
 dualentry,Performance Marketing Manager,Marketing,Marketing,,2026,160000,210000,1,2026-12-19
+dualentry,Principal Solutions Consultant,Sales,Sales,,2026,180000,235000,1,2026-12-19
 dualentry,Product Manager,Product,Product,,2026,220000,280000,1,2026-12-19
 dualentry,Revenue Operations Manager,Sales,Sales,,2026,150000,225000,1,2026-12-19
+dualentry,Sales Manager,Sales,Sales,,2026,160000,220000,1,2026-12-19
 dualentry,Senior AI Product Manager,Product,Product,,2026,220000,280000,1,2026-12-19
 dualentry,Senior Backend Engineer (NYC),Engineering,Engineering,,2026,200000,330000,1,2026-12-19
 dualentry,Senior Product Manager - Accounting,Product,Product,,2026,220000,280000,1,2026-12-19
 dualentry,"Senior Product Manager, AI Platform & Copilot",Product,Product,,2026,220000,280000,1,2026-12-19
 dualentry,Senior Recruiter (NYC),Human Resources,Human Resources,,2026,130000,200000,1,2026-12-19
 dualentry,Senior/Staff Product Designer,Product,Product,,2026,140000,225000,1,2026-12-19
+dualentry,Solutions Consultant,Sales,Sales,,2026,160000,200000,1,2026-12-19
 dualentry,Special Projects Product Manager,Business Operations,Business Operations,,2026,200000,200000,1,2026-12-19
 dualentry,Staff Product Manager,Product,Product,,2026,220000,280000,1,2026-12-19
+dualentry,"Strategic Partnerships Lead, Accounting Advisory",Sales,Sales,,2026,120000,200000,1,2026-12-19
+dualentry,"Strategic Partnerships Lead, Private Equity",Sales,Sales,,2026,120000,200000,1,2026-12-19
+dualentry,"Strategic Partnerships Lead, Solution Providers",Sales,Sales,,2026,120000,200000,1,2026-12-19
+dualentry,"Strategic Partnerships Lead, Technology Partnerships",Sales,Sales,,2026,120000,200000,1,2026-12-19
 dualentry,Technical Product Manager,Product,Product,,2026,220000,280000,1,2026-12-19
 duck-duck-go,"Senior Legal Counsel, Privacy",Law & Policy,Law & Policy,,2026,190500,190500,1,2026-12-19
 duet,Chief of Staff,Operations,Operations,,2026,140000,170000,1,2026-12-19
@@ -11525,6 +11561,7 @@ extropic,Principal Analog/Mixed Signal Engineer,Devices,Devices,,2026,200000,325
 extropic,Research Scientist - Machine Learning,Applications & Algorithms,Applications & Algorithms,,2026,150000,250000,2,2026-12-19
 extropic,Senior Analog/Mixed Signal Engineer,Devices,Devices,,2026,160000,300000,1,2026-12-19
 extropic,Test and Automation Engineer,Devices,Devices,,2026,90000,200000,1,2026-12-19
+f2-ai,Enterprise Account Executive,Revenue,Account Executive,,2026,130000,160000,1,2026-12-19
 f2-ai,Founding Technical Recruiter,Recruiting,Recruiting,,2026,150000,200000,1,2026-12-19
 f2-ai,Senior Software Engineer,"Engineering, Product, Design (EPD)","Engineering, Product, Design (EPD)",,2026,175000,240000,1,2026-12-19
 f2-ai,Staff AI Engineer,"Engineering, Product, Design (EPD)",Engineering,,2026,250000,300000,1,2026-12-19
@@ -11603,7 +11640,6 @@ fal-ai,"Senior Counsel, GTM",Legal,Legal,,2026,225000,275000,1,2026-12-19
 fal-ai,"Senior Data Scientist, Growth (Acquisition)",Engineering,Engineering,,2026,190000,230000,1,2026-12-19
 fal-ai,Senior Infrastructure Security Engineer,Engineering,Engineering,,2026,180000,250000,1,2026-12-19
 fal-ai,Senior Product Designer,Design,Design,,2026,180000,230000,1,2026-12-19
-fal-ai,"Senior Software Engineer, Data Platform",Engineering,Engineering,,2026,180000,225000,1,2026-12-19
 fal-ai,"Senior Software Engineer, Product",Engineering,Engineering,,2025,180000,250000,1,2026-12-19
 fal-ai,"Software Engineer, Distributed Systems",Engineering,Platform,,2025,180000,250000,1,2026-12-19
 fal-ai,"Software Engineer, Machine Learning-Backend",Engineering,ML,,2026,150000,200000,1,2026-12-19
@@ -11805,6 +11841,7 @@ firecrawl,General Counsel,Legal Team,Legal Team,,2026,310000,392000,1,2026-12-19
 firecrawl,Legal Engineer,Legal Team,Legal Team,,2026,200000,222000,1,2026-12-19
 firecrawl,"Platform Partnerships Lead, AI Labs & Agents",Partnerships Team,Partnerships Team,,2026,200000,234000,1,2026-12-19
 firecrawl,Research Engineer - Evals,Engineering Team,Engineering Team,,2026,250000,283000,1,2026-12-19
+first-resonance,Account Executive (Eastern Region),Sales,Sales,,2026,80000,100000,1,2026-12-19
 first-resonance,Data Engineer,Engineering,Engineering,,2026,140000,180000,1,2026-12-19
 first-resonance,DevOps Engineer,Engineering,Engineering,,2026,150000,180000,1,2026-12-19
 first-resonance,Product Manager (Supply Chain),Product,Product,,2026,140000,175000,1,2026-12-19
@@ -12984,6 +13021,7 @@ hellopatient,Software Engineer II,Engineering ,Engineering ,,2026,120000,160000,
 helm-ai,Machine Learning Engineer,AI/ML,AI/ML,,2026,150000,250000,1,2026-12-19
 helm-ai,Research Engineer,AI/ML,AI/ML,,2026,150000,250000,1,2026-12-19
 helm-ai,Senior Software Engineer,Platform,Platform,,2026,150000,250000,1,2026-12-19
+helpscout,Business Development Representative,Revenue,Revenue,,2026,71000,77000,1,2026-12-19
 helpscout,Director of Product Design,Product Design,Product Design,,2026,226000,242000,1,2026-12-19
 helsing,Field Engineer,Deployed Engineering,,,2026,95000,128000,1,2026-12-19
 helsing,Firmware Engineer,Hardware,,,2026,155000,198000,1,2026-12-19
@@ -13016,6 +13054,7 @@ hex-technologies,"Product Manager, Agent Governance",Product,Product,,2026,18900
 hex-technologies,"Product Manager, Agent Product",Product,Product,,2026,177000,236500,1,2026-12-19
 hex-technologies,Product Security Engineer,Engineering,Engineering,,2026,198750,310000,1,2026-12-19
 hex-technologies,Recruiting Coordinator,People,People,,2026,85000,100000,1,2026-12-19
+hex-technologies,"Sales Engineer, Enterprise",Customer,Customer,,2026,210000,265000,1,2026-12-19
 hex-technologies,Senior IT Systems Engineer,Engineering,Engineering,,2026,157000,239000,1,2026-12-19
 hex-technologies,"Software Engineer, AI Agent",Engineering,Engineering,,2026,198750,295000,1,2026-12-19
 hex-technologies,"Software Engineer, Backend (Product)",Engineering,Engineering,,2026,198750,295000,1,2026-12-19
@@ -13024,6 +13063,8 @@ hex-technologies,"Software Engineer, Fullstack",Engineering,Engineering,,2026,19
 hex-technologies,"Software Engineer, Infrastructure",Engineering,Engineering,,2026,214000,285000,1,2026-12-19
 hex-technologies,"Staff Software Engineer, Infrastructure",Engineering,Engineering,,2026,246000,329000,1,2026-12-19
 hex-technologies,Technical Recruiter,People,People,,2026,150000,210000,1,2026-12-19
+higgsfieldai,(Senior) Account Executive,Marketing & Sales,Marketing & Sales,,2026,125000,220000,1,2026-12-19
+higgsfieldai,"(Senior) Account Executive, Agency Partnerships",Marketing & Sales,Marketing & Sales,,2026,125000,220000,1,2026-12-19
 higgsfieldai,Assistant Controller,G&A,Finance & Operations,,2026,270000,300000,1,2026-12-19
 higgsfieldai,"Associate General Counsel, Procurement and Compute",G&A,Legal & Operations,,2026,286000,374000,1,2026-12-19
 higgsfieldai,Chief Accounting Officer,G&A,Finance & Operations,,2026,375000,450000,1,2026-12-19
@@ -13041,6 +13082,7 @@ higgsfieldai,"Member of Technical Staff, Platform Security",Engineering & Produc
 higgsfieldai,"Member of Technical Staff, Product Security",Engineering & Product,Security,,2026,200000,300000,1,2026-12-19
 higgsfieldai,"Senior Public Relations Manager - Consumer, Influencer & Entertainment",Marketing & Sales,Marketing & Sales,,2026,180000,210000,1,2026-12-19
 higgsfieldai,"Senior Public Relations Manager, Financial Communications",Public Relations,Public Relations,,2026,180000,210000,1,2026-12-19
+higgsfieldai,"Strategic Account Director, Agency Partnerships",Marketing & Sales,Marketing & Sales,,2026,220000,275000,1,2026-12-19
 highbeam,Growth Marketing Manager,GTM,GTM,,2026,100000,150000,1,2026-12-19
 highbeam,Senior Product Designer,Product,Product,,2026,200000,250000,1,2026-12-19
 highbeam,Senior Product Manager (Fintech),Product,Product,,2026,200000,250000,1,2026-12-19
@@ -13149,6 +13191,7 @@ homebound,Senior / Staff AI Engineer,Engineering,Engineering,,2026,160000,220000
 homebound,Senior Paralegal,Legal,Legal,,2026,110000,125000,1,2026-12-19
 homebound,"Senior Product Designer, Mobile",Product,Product,,2026,150000,170000,1,2026-12-19
 honeydew,People Operations Manager,Business,Product,,2026,110000,140000,1,2026-12-19
+hopper,"Engineering Manager, Subledger",Platform,Platform,,2026,200000,250000,1,2026-12-19
 horizon3ai,"Director of Engineering, Threat Research",Engineering,Engineering HQ,,2026,272425,320500,1,2026-12-19
 horizon3ai,"Director of Engineering, Webapp & AI Attack",Engineering,WebApp,,2026,290000,340000,1,2026-12-19
 horizon3ai,"Engineering Manager, Cloud Infrastructure",Engineering,Cloud Infrastructure,,2026,220000,260000,1,2026-12-19
@@ -13230,6 +13273,7 @@ hyperbolic,Recruiting Coordinator,People,People,,2026,80000,110000,1,2026-12-19
 hyperbolic,Senior Account Executive,Sales,Sales,,2026,150000,225000,1,2026-12-19
 hyperbolic,VP of Engineering,Engineering,Engineering,,2026,300000,400000,1,2026-12-19
 hyperexponential,Field Marketing Manager,Revenue,Marketing,,2026,105000,155000,1,2026-12-19
+hyperexponential,Senior Actuarial Solutions Engineer,Revenue,Field Engineering,,2026,160000,195000,1,2026-12-19
 hyperlight,Electro-Optic Modulator Design Engineer,Engineering,,,2026,130000,250000,1,2026-12-19
 hyperlight,Photonic Layout Engineer,Engineering,,,2026,100000,180000,1,2026-12-19
 hyperlight,"Program Manager, PIC Development",Engineering,,,2026,120000,200000,1,2026-12-19
@@ -13321,6 +13365,7 @@ id-me,Staff Software Engineer - Reporting & Billing,Engineering,,,2026,174000,22
 id-me,Staff Software Engineer – Testing & Evals Frameworks,Engineering,,,2026,174000,229000,1,2026-12-19
 id-me,Staff Software Engineer – Trust Service Team,Engineering,,,2026,194000,253000,1,2026-12-19
 id-me,"Staff Software Engineer, PostgreSQL Specialist",Engineering,,,2026,174000,229000,1,2026-12-19
+ideals,Account Executive (NYC),Key Accounts,Key Accounts - New York,,2026,80000,100000,1,2026-12-19
 ideo,Business Design Lead,Business Design,,,2026,100000,160000,1,2026-12-19
 ideo,"Senior Designer, Visual Interaction Design",Interaction Design,,,2026,80000,100000,1,2026-12-19
 ideo,Senior Software Design Lead,Software Design,,,2026,130000,150000,1,2026-12-19
@@ -14701,7 +14746,6 @@ may-mobility,Controller/Chief Accounting Officer,G&A,,,2026,170000,250000,1,2026
 may-mobility,"Director, Performance Analytics",Autonomy Engineering,,,2026,217000,312000,1,2026-12-19
 mazedesign,"Demand Generation Campaign Manager (Remote, US - ET/CT)",Marketing,Demand Generation,,2026,100000,118000,1,2026-12-19
 mazedesign,"Strategic Account Executive, Named Accounts (Remote, US)",Sales & Customer Success,Strategic Sales,,2026,150000,177000,1,2026-12-19
-mazehq,Growth Marketing Manager,GTM,GTM,,2026,140000,160000,1,2026-12-19
 mcwane-inc,Kennedy Valve-Product Design Engineer,,,,2026,80480,99416,1,2026-12-19
 mcwane-inc,Tyler Pipe - Senior Accountant,,,,2026,85000,92000,1,2026-12-19
 mecka-ai,Commercial and International Counsel,Operations,Finance & Legal,,2026,180000,260000,1,2026-12-19
@@ -14968,7 +15012,11 @@ monday-com,Account Executive Mid-Market,Consulting,Consulting Mid Market,,2026,1
 monday-com,Commercial Account Executive,Consulting,Consulting SMB,,2026,100800,155520,2,2026-12-19
 monday-com,Commercial Account Executive,Consulting,Consulting SMB,,2026,111840,172800,1,2026-12-19
 monday-com,Commercial Legal Counsel,Commercial Counsel,Commercial Counsel,,2026,180000,230000,1,2026-12-19
+monday-com,Forward Deployed Engineer,Delivery & Solutions,Delivery US,,2026,130000,180000,1,2026-12-19
+monday-com,"Manager, Forward Deployed Consulting",Delivery & Solutions,Delivery US,,2026,145000,195000,2,2026-12-19
+monday-com,"Manager, Forward Deployed Consulting",Delivery & Solutions,Delivery US,,2026,170000,215000,1,2026-12-19
 monday-com,People Operations Specialist,People Line,HRBP Revenue,,2026,65000,115000,1,2026-12-19
+monday-com,Sales Development Representative,Revenue Growth,Sales Development,,2026,75000,85000,1,2026-12-19
 monday-com,Senior Channel Partner Marketing Manager,Partnerships,Partners Marketing,,2026,130000,170000,1,2026-12-19
 monday-com,Senior Revenue Operations Analyst,Revenue Operations,RevOps,,2026,153000,175000,1,2026-12-19
 monday-com,Solutions Engineering,Solutions Engineering,Solutions Engineering NAM,,2026,148000,165000,1,2026-12-19
@@ -16021,6 +16069,7 @@ percepta,Research Scientist – World Modeling,Research,Research,,2026,200000,40
 percepta,Technical Recruiter,Operations,Recruiting and People Operations,,2026,150000,250000,1,2026-12-19
 perchwell,Product Manager,Product,Product,,2026,155000,175000,1,2026-12-19
 perchwell,Product Marketing Manager,Marketing,Marketing,,2026,130000,150000,1,2026-12-19
+perchwell,Senior Customer Success Manager,Customer Success,Customer Success,,2026,115000,140000,1,2026-12-19
 perchwell,Senior Technical Program Manager,Product,Product,,2026,180000,205000,1,2026-12-19
 peregrine-technologies,Applied AI Engineering Lead,Applied AI / ML,,,2026,225000,320000,1,2026-12-19
 peregrine-technologies,Director of Communications,Corporate Communications,,,2026,228000,266000,1,2026-12-19
@@ -16060,6 +16109,7 @@ pico,Global Head of Network Engineering and Services,Network Engineering,,,2026,
 pico,Senior Sales Engineer- Corvil Analytics,Sales Engineering AMRS,,,2026,150000,180000,1,2026-12-19
 picogrid,Electrical Engineer,Engineering,Engineering,,2026,180000,220000,1,2026-12-19
 picogrid,Field Operations Engineer,Engineering,Engineering,,2026,70000,120000,1,2026-12-19
+picogrid,Forward Deployed Engineer,Engineering,Engineering,,2025,120000,200000,1,2026-12-19
 picogrid,Mission Program Manager,Operations,Operations,,2026,150000,220000,1,2026-12-19
 picogrid,SCIF Security Manager,Cybersecurity,Cybersecurity,,2026,130000,200000,1,2026-12-19
 picogrid,"Senior Software Engineer, Platform",Engineering,Engineering,,2026,150000,250000,1,2026-12-19
@@ -16143,15 +16193,21 @@ point72,Quantitative Developer - CIO Office,Quant Management,,,2024,175000,30000
 point72,Quantitative Researcher - Macro,Quant Management,,,2024,150000,200000,1,2026-12-19
 point72,Quantitative Researcher - Systematic Credit,Quant Management,,,2024,150000,200000,1,2026-12-19
 point72,"Quantitative Researcher, Trading Research",Quant Management,,,2024,125000,200000,1,2026-12-19
+pointone,Account Executive,Sales,Sales,,2025,120000,160000,1,2026-12-19
 pointone,Brand Designer,GTM,GTM,,2026,85000,120000,1,2026-12-19
+pointone,Customer Success Lead,Customer Success,Customer Success,,2025,140000,170000,1,2026-12-19
+pointone,Customer Success Manager,Customer Success,Customer Success,,2026,90000,150000,1,2026-12-19
+pointone,Forward Deployed Engineer,Engineering,Engineering,,2026,140000,225000,1,2026-12-19
 pointone,"Growth Marketing Manager, Paid",GTM,GTM,,2026,120000,180000,1,2026-12-19
 pointone,Marketing Manager,GTM,GTM,,2026,125000,175000,1,2026-12-19
 pointone,Product Engineer,Engineering,Engineering,,2026,150000,225000,1,2026-12-19
 pointone,Product Reliability Engineer,Engineering,Engineering,,2026,100000,160000,1,2026-12-19
 pointone,Recruiter,Operations,Operations,,2026,130000,200000,1,2026-12-19
+pointone,Sales Development Representative,Sales,Sales,,2026,75000,95000,1,2026-12-19
 pointone,Security & Infrastructure Engineer,Engineering,Engineering,,2026,160000,220000,1,2026-12-19
 pointone,Senior Software Engineer,Engineering,Engineering,,2026,150000,220000,1,2026-12-19
 pointone,Software Engineer,Engineering,Engineering,,2026,120000,180000,1,2026-12-19
+pointone,Solutions Engineer,Sales,Sales,,2026,112000,155000,1,2026-12-19
 polyai,"Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST)",Engineering,,,2026,150000,180000,1,2026-12-19
 polymarket,"Director of Engineering, Clearing, Payments & Risk",Engineering,"Engineering, US",,2026,350000,400000,1,2026-12-19
 polymarket,"Director, Data Analytics",Data,Data,,2026,400000,500000,1,2026-12-19
@@ -16792,6 +16848,8 @@ rockstar,Sr. Full-Stack Engineer,,,,2026,120000,140000,1,2026-12-19
 rockstar,"Sr. Full-Stack Engineer, Ledger & Financial Systems",,,,2026,120000,140000,1,2026-12-19
 rockstar-games,Senior Product Designer,Creative Services,,,2026,120000,155000,1,2026-12-19
 rogo,Director of Treasury,Finance,Finance,,2026,230000,270000,1,2026-12-19
+rogo,"Director, Content and Data Partnerships",Ops,Ops,,2026,200000,250000,1,2026-12-19
+rogo,"Sales Manager, Commercial",GTM,GTM,,2026,150000,200000,1,2026-12-19
 rogo,Talent Acquisition | Director of GTM Recruiting,Talent,Talent,,2026,200000,250000,1,2026-12-19
 rokt,Senior Litigation Counsel,Legal,,,2026,227000,446000,1,2026-12-19
 rokt,Senior Solutions Engineer,Customer Success,,,2026,214000,228000,1,2026-12-19
@@ -16800,6 +16858,10 @@ roo,Senior Brand & Integrated Marketing Manager,Marketing,,,2026,145000,185000,1
 roo,Senior Growth Marketing Manager (B2B - Hospitals),Marketing,,,2026,140000,195000,1,2026-12-19
 roo,Senior International Marketing Manager,Marketing,,,2026,135000,190000,1,2026-12-19
 roo,Senior Product Manager (Relief to Hire),Product Management,,,2026,165000,225000,1,2026-12-19
+rox-data-corp,Enterprise Account Executive (Austin),GTM,GTM,,2026,150000,170000,1,2026-12-19
+rox-data-corp,Enterprise Account Executive (Denver),GTM,GTM,,2026,150000,170000,1,2026-12-19
+rox-data-corp,Enterprise Account Executive (NY),GTM,GTM,,2026,150000,170000,1,2026-12-19
+rox-data-corp,Enterprise Account Executive (San Francisco),GTM,GTM,,2026,150000,170000,1,2026-12-19
 rox-data-corp,Forward Deployed Engineer (NYC),Growth,FDE,,2026,180000,200000,1,2026-12-19
 rox-data-corp,"Growth Engineer, Recruiting",Talent,Talent,,2026,150000,200000,1,2026-12-19
 rox-data-corp,InfoSec Engineer (Risk and Compliance),Engineering,Engineering,,2026,180000,220000,1,2026-12-19
@@ -17376,7 +17438,6 @@ singlestore-linkedin,Staff Software Engineer,Engine,,,2026,160000,210000,1,2026-
 singlestore-linkedin,Strategic Account Executive (Boston/NY),Strategic Americas Sales,,,2026,90000,150000,1,2026-12-19
 singlestore-linkedin,Strategic Account Executive (California),Strategic Americas Sales,,,2026,90000,150000,1,2026-12-19
 singlestore-linkedin,Support Engineer,Technical Support,,,2026,90000,130000,1,2026-12-19
-siro,Customer Success Manager,Customer Success,Customer Success,,2026,140000,180000,1,2026-12-19
 siro,GTM Operations Manager,Operations,Operations,,2026,180000,215000,1,2026-12-19
 siro,Private Equity Partnerships (Lead/Head of),Sales,Sales,,2026,200000,230000,1,2026-12-19
 siro,"Product Marketing, Senior Manager/Director",Marketing,Marketing,,2026,210000,235000,1,2026-12-19
@@ -17661,6 +17722,7 @@ sportradar,Senior Product Manager – Prediction Markets & US Sports Data,,,,202
 sportradar,Staff Software Engineer,,,,2026,170000,190000,1,2026-12-19
 spoton,Product Manager (Owner Experiences),Product,Product Management,,2026,185000,215000,1,2026-12-19
 spoton,Senior Analytics Platform Engineer,Engineering,Engineering,,2026,137550,173000,1,2026-12-19
+sprig,Customer Success Engineer,Customer Success,Customer Success,,2026,120000,150000,1,2026-12-19
 sprig,"Senior Product Manager, Core",Product,Product,,2026,200000,255000,1,2026-12-19
 sprig,Senior Recruiter,General Administration,General Administration,,2026,160000,200000,1,2026-12-19
 sprinter-health,Product Engineering - Engineering Manager / Sr. Engineering Manager,Sprinter Health,Engineering,,2026,235000,275000,1,2026-12-19
@@ -17715,6 +17777,7 @@ standardbots,Senior Electrical Engineer (Hybrid),Hardware,Hardware,,2026,120000,
 standardbots,Senior Embedded Software Engineer -Functional Safety,Software,Software,,2026,180000,215000,1,2026-12-19
 standardbots,Senior Robotics Control Systems Engineer,Software,Software,,2026,180000,215000,1,2026-12-19
 standardbots,Staff AI Research Engineer,Software,Software,,2026,250000,300000,1,2026-12-19
+standardbots,Staff Forward Deployed Engineer,Software,Software,,2026,215000,275000,1,2026-12-19
 standardbots,Staff Software Development Engineer in Test (SDET),Software,Software,,2026,140000,190000,1,2026-12-19
 standardbots,Strategy & Operations Manager,Operations,Operations,,2026,180000,210000,1,2026-12-19
 standinsurance,Applied Science Platform Engineer,Science & Engineering,Applied Science,,2026,195000,225000,1,2026-12-19
@@ -18096,6 +18159,7 @@ tekion,Salesforce Technical Lead Engineer,All Cost Centers,Internal Engineering 
 tekion,Senior Product Learning Expert - Accounting training,All Cost Centers,Learning & Development,,2026,88875,148000,1,2026-12-19
 telus-digital,Digital Marketing Manager,DS Operations,Digital Marketing,,2026,95000,127000,1,2026-12-19
 telus-digital,Digital Marketing Manager (Braze),DS Operations,Digital Marketing,,2026,95000,127000,1,2026-12-19
+telus-digital,"Director, AI Forward Deployed Researcher",Commercial,AI Data Solutions Commercial,,2026,211000,264000,1,2026-12-19
 telus-digital,Principal Solution Engineer,DS Operations,Salesforce,,2026,150000,180000,1,2026-12-19
 telus-digital,"Roboticist (Embodied AI, Machine Learning, Computer Vision)",AI Digital Solutions,Physical AI Operations,,2026,128000,160000,1,2026-12-19
 telus-digital,Senior Robotics Engineer (Applied AI),AI Digital Solutions,Physical AI Operations,,2026,128000,160000,1,2026-12-19
@@ -18549,10 +18613,13 @@ tradeify,Social Media Specialist,Marketing,Social Media,,2026,60000,60000,1,2026
 transfr,Financial Analyst,Finance,Finance,,2026,80000,100000,1,2026-12-19
 transfr,IT Support Specialist,IT Security,IT Security,,2026,50000,65000,1,2026-12-19
 transfr,Revenue Operations Analyst,Corporate Services,Corporate Services,,2026,95000,108000,1,2026-12-19
+transfr,"Sales Manager, West",Sales,Sales,,2026,130000,140000,1,2026-12-19
 trase-systems,Head of Solutions Engineering,Trase - Commercial ,,,2026,220000,240000,1,2026-12-19
 trase-systems,"Staff DevOps Engineer, Platform Infrastructure",Trase - Engineering,,,2026,210000,240000,1,2026-12-19
 tremendous,"GTM Engineer, Marketing",Revenue Strategy & Operations,Revenue Strategy & Operations,,2026,135000,180000,1,2026-12-19
 tremendous,GTM Engineering Manager,Revenue Strategy & Operations,Revenue Strategy & Operations,,2026,190000,230000,1,2026-12-19
+tremendous,Sales Development Representative - Outbound (Higher Education),Sales,Sales,,2026,65000,70000,1,2026-12-19
+tremendous,Senior Customer Success Manager,Customer Success,Customer Success,,2026,160000,220000,1,2026-12-19
 tremendous,Senior Product Designer,Design,Design,,2026,200000,265000,1,2026-12-19
 tremendous,"Senior Product Designer, Foundations",Design,Design,,2026,200000,265000,1,2026-12-19
 tremendous,Senior Product Manager,Product,Product Managers,,2026,225000,300000,1,2026-12-19
@@ -19152,8 +19219,6 @@ vendelux,Product Designer (Staff),Product,Product,,2026,168000,205000,1,2026-12-
 vendelux,Product Manager (Senior),Product,Product,,2026,151000,186000,1,2026-12-19
 vendelux,Product Manager (Staff),Product,Product,,2026,168000,205000,1,2026-12-19
 vendelux,Senior Marketing Manager,Marketing,Marketing,,2026,175000,190000,1,2026-12-19
-vendelux,Staff AI Engineer (NYC),Data,Data,,2026,250000,300000,1,2026-12-19
-vendelux,Staff Backend Engineer,Engineering,Engineering,,2026,225000,250000,1,2026-12-19
 veo-corporate-careers,Human Resources Generalist,People Operations,,,2026,85000,95000,1,2026-12-19
 veo-corporate-careers,"Program Manager, Network Optimization and Productivity",Central Operations,,,2026,110000,135000,1,2026-12-19
 vera-institute-of-justice,"Director, Digital Strategy, Communications",Communications & External Affairs,,,2026,140000,150000,1,2026-12-19
@@ -19232,8 +19297,6 @@ vizcom,"Data Engineer, Machine Learning","EPD (Engineering, Product, Design)",En
 vizcom,"Research Engineer, Lead",Research,Research,,2026,164000,215000,1,2026-12-19
 vizcom,Senior Product Engineer,"EPD (Engineering, Product, Design)",Engineering,,2026,195000,225000,1,2026-12-19
 vizcom,Senior Software Engineer – Backend,"EPD (Engineering, Product, Design)",Engineering,,2025,195000,225000,1,2026-12-19
-voize,Account Executive - US,Sales,Sales,,2026,105000,115000,1,2026-12-19
-voize,Enterprise Account Executive - US,Sales,Sales,,2026,120000,150000,1,2026-12-19
 voize,Founding Product Manager - US,Product,Product,,2026,200000,250000,1,2026-12-19
 voize,Founding Product Manager - US Remote,Product,Product,,2026,170000,200000,1,2026-12-19
 volta,Group Product Manager - Control Plane,Product,Product,,2026,225000,330000,1,2026-12-19
@@ -19654,6 +19717,7 @@ workos,Engineering Manager - Dashboard,Engineering,Engineering,,2026,250000,3200
 workstream,Senior Accountant,AI- Native Services,,,2026,70000,80000,13,2026-12-19
 workstream,Senior Full Stack Engineer,Engineering ,,,2026,140000,160000,1,2026-12-19
 workstream,Staff Full Stack Engineer,Engineering ,,,2026,160000,180000,1,2026-12-19
+worldly,"Account Manager, Supply Chain ESG",Growth,Growth,,2026,110000,125000,1,2026-12-19
 worldly,Senior Data Engineer,Technology (Other),Technology (Other),,2026,135000,165000,1,2026-12-19
 worldstrides,Account Executive - Sports,Group - K12 International Sales ,,,2026,50000,55000,1,2026-12-19
 worldstrides,Brand Marketing Manager,Marketing ,,,2026,125000,135000,1,2026-12-19
