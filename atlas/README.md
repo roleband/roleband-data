@@ -214,9 +214,9 @@ what was measured when there was enough. Three things contradict a row:
 - The current postings call the range on-target or total pay, and none calls it base.
 - Its `anchor` is now another family's title. Where the title names another family's
   job, that settles it, for a row of any year. Where it names no family, the row goes
-  only when every posting of the refreshed year that carries the title at that exact
-  range reads elsewhere. A plain software title contradicts nothing: many departments
-  post it at one range.
+  only when every posting of the refreshed year that carries the title and states that
+  exact range as base pay reads elsewhere. A plain software title contradicts nothing:
+  many departments post it at one range.
 
 A build leaves out a range its postings call on-target or total pay, here and in
 `posted_pay`, and a salary field nobody names at a role that may be paid commission. A row
