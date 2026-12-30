@@ -207,10 +207,11 @@ row may name a range the company no longer posts, and one refresh measures one y
 and keeps the rows of another.
 
 A refresh drops what its evidence contradicts. Too little evidence to decide keeps
-what was measured when there was enough. Two things contradict a row:
+what was measured when there was enough. Three things contradict a row:
 
 - The current postings disagree about the range. It then names no band, and the
   dissenting postings are never guessed into agreement.
+- The current postings call the range on-target or total pay, and none calls it base.
 - Its `anchor` is now another family's title. Where the title names another family's
   job, that settles it, for a row of any year. Where it names no family, the row goes
   only when every posting of the refreshed year that carries the title at that exact
